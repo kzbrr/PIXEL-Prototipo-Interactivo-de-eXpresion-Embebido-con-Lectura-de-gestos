@@ -1,0 +1,9 @@
+# archivos temporales de Word y Office
+~$*
+*.tmp
+
+# respaldos de FreeCAD y del sistema
+*.FCBak
+*.bak
+Thumbs.db
+desktop.ini
